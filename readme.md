@@ -1,7 +1,6 @@
-# Home-Service Demand Analytics Data Warehouse
-
 <img width="1376" height="768" alt="Gemini_Generated_Image_rktatorktatorkta" src="https://github.com/user-attachments/assets/6ea2b973-b598-482e-9ed3-6fb2c35807ab" />
 
+# Home-Service Demand Analytics Data Warehouse
 
 ## 📋 Project Overview
 This project delivers a robust, automated analytics data warehouse that tracks and evaluates consumer demand trends in the United States home-services sector. By analyzing search volume trends, the platform answers critical business questions regarding seasonal demand fluctuations, regional market expansion opportunities, and shifting consumer intent.
