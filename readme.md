@@ -42,7 +42,3 @@ The database reporting views are fully optimized for direct connection to standa
 * **Excel:** Link tables via Power Query for ad-hoc analytical modeling, fast pivoting, and quick charting.
 * **Python:** Stream data directly into pandas DataFrames via SQLAlchemy or dedicated drivers for advanced statistical forecasting.
 
-## 👤 Project Author
-* **Name:** [Your Name]
-* **Contact:** [Your Email / LinkedIn Profile]
-* **Portfolio:** [Link to your professional portfolio or personal website]
