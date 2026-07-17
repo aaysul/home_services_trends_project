@@ -1,4 +1,4 @@
-<img width="1376" height="768" alt="Gemini_Generated_Image_rktatorktatorkta" src="https://github.com/user-attachments/assets/6ea2b973-b598-482e-9ed3-6fb2c35807ab" />
+<img width="1376" height="768" alt="Project Image" src="https://github.com/user-attachments/assets/aaa8828e-e611-4950-9bc5-a82ce132904d" />
 
 # Home-Service Demand Analytics Data Warehouse
 
